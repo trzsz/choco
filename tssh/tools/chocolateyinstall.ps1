@@ -1,12 +1,12 @@
 $ErrorActionPreference = 'Stop'
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url32       = 'https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.26/tssh_0.1.26_windows_i386.zip'
-$url64       = 'https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.26/tssh_0.1.26_windows_x86_64.zip'
-$urlARM      = 'https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.26/tssh_0.1.26_windows_aarch64.zip'
-$checksum32  = 'd0c0e89070b4e9147f67d1fddfda2c6a6cbcff79627f177cc3afad02bd9f0da8'
-$checksum64  = '15f788e31d08176028d179aa6c9ad0c89b995d6986ce280a50c66fd0c91397da'
-$checksumARM = '2d32d89f41f1dc374e8ec3749c0f2a1634e0deec74bc296e38a16ca76978aabe'
+$url32       = 'https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.27/tssh_0.1.27_windows_i386.zip'
+$url64       = 'https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.27/tssh_0.1.27_windows_x86_64.zip'
+$urlARM      = 'https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.27/tssh_0.1.27_windows_aarch64.zip'
+$checksum32  = '1dd70e2e32cf76fe391d9bd1931e178d1c4663fa4f02386765be113906c8fb2c'
+$checksum64  = '7d71f7103f0c9575ed4be259f6c22528dd0eaed20a72560173ccc4f4b8ba8a52'
+$checksumARM = '826281f6a111ce290062bc3125c3d5c075916763536a30b6100460f372b6c8e3'
 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
