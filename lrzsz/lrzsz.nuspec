@@ -3,7 +3,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>lrzsz</id>
-    <version>0.12.21</version>
+    <version>0.13.1</version>
     <title>lrzsz ( rz / sz )</title>
     <owners>Lonny Wong</owners>
     <authors>Chuck Forsberg, Matt Porter, Mike Black, Uwe Ohse</authors>
