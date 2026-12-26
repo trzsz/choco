@@ -1,12 +1,12 @@
 $ErrorActionPreference = 'Stop'
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url32       = 'https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_windows_i386.zip'
-$url64       = 'https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_windows_x86_64.zip'
-$urlARM      = 'https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_windows_aarch64.zip'
-$checksum32  = 'bf79b4a5e9f17b416e3537ad54079a4bb3136dbfe7ab44f50b81b0869df98ae0'
-$checksum64  = '3c88645d69b5a75b7258beceed361df33923ac0deab50e7e51837f2b0f0022f9'
-$checksumARM = 'cc4ec00dcdb8ad7a2f1343bd471c7bc6ea8987aaaf635dd4e753a4eb60d3af21'
+$url32       = 'https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_windows_i386.zip'
+$url64       = 'https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_windows_x86_64.zip'
+$urlARM      = 'https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_windows_aarch64.zip'
+$checksum32  = 'f09fe658fdc8882c087f52dfd2a778967c977ad1188172bc05090e8f85cd7724'
+$checksum64  = '48ae6a2234bddc28612f205aa9373d3d1e92857bcb965acdf457bca6041582fd'
+$checksumARM = '678179563d1a03915746b5e126c27fbee657667cd01e63a6fbc7bf4c9f653c1e'
 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
